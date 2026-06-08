@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0081846,1,0.741,Lead AI Engineer with 6.7 yrs; 3 AI core skills; response rate 0.73.
+CAND_0039754,2,0.7387,Senior Applied Scientist with 16.2 yrs; 5 AI core skills; response rate 0.81.
+CAND_0071974,3,0.7196,Senior AI Engineer with 7.8 yrs; 4 AI core skills; response rate 0.76.
+CAND_0005538,4,0.7107,Senior AI Engineer with 5.9 yrs; 1 AI core skills; response rate 0.81.
+CAND_0055905,5,0.7073,Senior Machine Learning Engineer with 8.1 yrs; 4 AI core skills; response rate 0.87.
+CAND_0006567,6,0.705,Senior AI Engineer with 7.9 yrs; 4 AI core skills; response rate 0.79.
+CAND_0086022,7,0.6955,Senior Applied Scientist with 5.3 yrs; 5 AI core skills; response rate 0.55.
+CAND_0034849,8,0.6883,AI Research Engineer with 3.1 yrs; 1 AI core skills; response rate 0.29.
+CAND_0088378,9,0.6882,AI Research Engineer with 6.0 yrs; 3 AI core skills; response rate 0.58.
+CAND_0022415,10,0.6868,AI Research Engineer with 3.2 yrs; 2 AI core skills; response rate 0.71.
+CAND_0023076,11,0.6858,AI Research Engineer with 3.7 yrs; 0 AI core skills; response rate 0.61.
+CAND_0060315,12,0.6848,Senior Software Engineer (ML) with 5.4 yrs; 2 AI core skills; response rate 0.63.
+CAND_0093193,13,0.6848,Senior Machine Learning Engineer with 7.9 yrs; 3 AI core skills; response rate 0.61.
+CAND_0070333,14,0.6845,AI Research Engineer with 4.7 yrs; 3 AI core skills; response rate 0.48.
+CAND_0024630,15,0.6844,AI Research Engineer with 3.0 yrs; 3 AI core skills; response rate 0.43.
+CAND_0064130,16,0.6835,AI Research Engineer with 6.7 yrs; 4 AI core skills; response rate 0.67.
+CAND_0090300,17,0.6834,AI Research Engineer with 5.3 yrs; 2 AI core skills; response rate 0.94.
+CAND_0061257,18,0.6832,Staff Machine Learning Engineer with 8.0 yrs; 2 AI core skills; response rate 0.87.
+CAND_0008517,19,0.6827,AI Research Engineer with 5.6 yrs; 0 AI core skills; response rate 0.8.
+CAND_0078785,20,0.6795,AI Research Engineer with 6.3 yrs; 1 AI core skills; response rate 0.91.
+CAND_0007008,21,0.6792,Senior Software Engineer (ML) with 3.7 yrs; 0 AI core skills; response rate 0.66.
+CAND_0062707,22,0.6783,Senior Software Engineer (ML) with 5.6 yrs; 0 AI core skills; response rate 0.3.
+CAND_0042441,23,0.678,AI Research Engineer with 4.1 yrs; 2 AI core skills; response rate 0.72.
+CAND_0091254,24,0.6777,AI Research Engineer with 5.2 yrs; 5 AI core skills; response rate 0.53.
+CAND_0075491,25,0.6765,AI Research Engineer with 6.0 yrs; 1 AI core skills; response rate 0.4.
+CAND_0037424,26,0.6761,AI Research Engineer with 5.6 yrs; 5 AI core skills; response rate 0.34.
+CAND_0046064,27,0.6749,Senior NLP Engineer with 8.9 yrs; 1 AI core skills; response rate 0.78.
+CAND_0062413,28,0.6743,AI Research Engineer with 6.6 yrs; 4 AI core skills; response rate 0.71.
+CAND_0004402,29,0.6739,AI Research Engineer with 6.0 yrs; 5 AI core skills; response rate 0.83.
+CAND_0076412,30,0.6737,AI Research Engineer with 5.8 yrs; 1 AI core skills; response rate 0.54.
+CAND_0080315,31,0.6728,AI Research Engineer with 4.1 yrs; 4 AI core skills; response rate 0.29.
+CAND_0015760,32,0.6725,AI Research Engineer with 4.4 yrs; 1 AI core skills; response rate 0.64.
+CAND_0044871,33,0.6725,Java Developer with 3.4 yrs; 1 AI core skills; response rate 0.29.
+CAND_0044890,34,0.6723,AI Research Engineer with 5.0 yrs; 4 AI core skills; response rate 0.79.
+CAND_0017590,35,0.6723,AI Research Engineer with 5.1 yrs; 2 AI core skills; response rate 0.56.
+CAND_0081549,36,0.6722,Java Developer with 2.7 yrs; 1 AI core skills; response rate 0.66.
+CAND_0023458,37,0.6719,AI Research Engineer with 5.0 yrs; 5 AI core skills; response rate 0.69.
+CAND_0018925,38,0.6691,AI Research Engineer with 5.8 yrs; 0 AI core skills; response rate 0.45.
+CAND_0072803,39,0.669,AI Research Engineer with 3.3 yrs; 0 AI core skills; response rate 0.56.
+CAND_0050454,40,0.6686,AI Engineer with 6.8 yrs; 1 AI core skills; response rate 0.77.
+CAND_0024620,41,0.6683,AI Engineer with 5.9 yrs; 0 AI core skills; response rate 0.41.
+CAND_0020845,42,0.6679,AI Research Engineer with 7.0 yrs; 1 AI core skills; response rate 0.35.
+CAND_0069773,43,0.6678,AI Research Engineer with 6.0 yrs; 3 AI core skills; response rate 0.28.
+CAND_0031570,44,0.6677,Java Developer with 4.2 yrs; 2 AI core skills; response rate 0.54.
+CAND_0005602,45,0.6676,Java Developer with 7.5 yrs; 0 AI core skills; response rate 0.17.
+CAND_0089249,46,0.6668,Senior Software Engineer (ML) with 3.1 yrs; 5 AI core skills; response rate 0.47.
+CAND_0091423,47,0.6665,Java Developer with 7.9 yrs; 0 AI core skills; response rate 0.46.
+CAND_0059795,48,0.6661,Senior Software Engineer (ML) with 5.6 yrs; 2 AI core skills; response rate 0.75.
+CAND_0069481,49,0.6661,Java Developer with 9.4 yrs; 0 AI core skills; response rate 0.41.
+CAND_0098846,50,0.6658,AI Engineer with 7.6 yrs; 0 AI core skills; response rate 0.62.
+CAND_0014301,51,0.6656,Java Developer with 6.1 yrs; 1 AI core skills; response rate 0.61.
+CAND_0003367,52,0.665,QA Engineer with 1.9 yrs; 4 AI core skills; response rate 0.7.
+CAND_0044222,53,0.6646,AI Engineer with 7.7 yrs; 2 AI core skills; response rate 0.6.
+CAND_0019447,54,0.6646,AI Research Engineer with 3.2 yrs; 0 AI core skills; response rate 0.76.
+CAND_0071665,55,0.6645,Java Developer with 4.7 yrs; 2 AI core skills; response rate 0.66.
+CAND_0015065,56,0.6645,AI Research Engineer with 3.9 yrs; 2 AI core skills; response rate 0.84.
+CAND_0051466,57,0.6633,AI Research Engineer with 5.3 yrs; 1 AI core skills; response rate 0.65.
+CAND_0042072,58,0.6629,Java Developer with 8.9 yrs; 1 AI core skills; response rate 0.79.
+CAND_0097037,59,0.6626,AI Research Engineer with 6.1 yrs; 5 AI core skills; response rate 0.4.
+CAND_0097748,60,0.6626,Java Developer with 5.1 yrs; 1 AI core skills; response rate 0.26.
+CAND_0054189,61,0.6626,Backend Engineer with 4.8 yrs; 2 AI core skills; response rate 0.54.
+CAND_0085085,62,0.6625,Java Developer with 7.4 yrs; 0 AI core skills; response rate 0.21.
+CAND_0019200,63,0.6625,AI Research Engineer with 7.0 yrs; 2 AI core skills; response rate 0.66.
+CAND_0081321,64,0.6621,Senior Software Engineer (ML) with 5.3 yrs; 1 AI core skills; response rate 0.47.
+CAND_0068434,65,0.662,Backend Engineer with 7.5 yrs; 0 AI core skills; response rate 0.29.
+CAND_0062032,66,0.6617,Java Developer with 6.0 yrs; 1 AI core skills; response rate 0.7.
+CAND_0053591,67,0.6614,AI Engineer with 5.3 yrs; 1 AI core skills; response rate 0.81.
+CAND_0021763,68,0.6604,QA Engineer with 8.8 yrs; 1 AI core skills; response rate 0.16.
+CAND_0086528,69,0.66,Backend Engineer with 6.0 yrs; 2 AI core skills; response rate 0.2.
+CAND_0033179,70,0.66,AI Research Engineer with 6.9 yrs; 3 AI core skills; response rate 0.84.
+CAND_0045736,71,0.6599,Java Developer with 4.2 yrs; 0 AI core skills; response rate 0.59.
+CAND_0000422,72,0.6598,AI Research Engineer with 6.3 yrs; 1 AI core skills; response rate 0.79.
+CAND_0067685,73,0.6598,Java Developer with 5.8 yrs; 0 AI core skills; response rate 0.82.
+CAND_0043829,74,0.6596,AI Research Engineer with 4.8 yrs; 2 AI core skills; response rate 0.78.
+CAND_0068765,75,0.6593,QA Engineer with 9.1 yrs; 1 AI core skills; response rate 0.49.
+CAND_0046869,76,0.6591,Java Developer with 3.5 yrs; 0 AI core skills; response rate 0.59.
+CAND_0022149,77,0.659,Java Developer with 8.9 yrs; 1 AI core skills; response rate 0.28.
+CAND_0012063,78,0.659,Java Developer with 5.2 yrs; 2 AI core skills; response rate 0.29.
+CAND_0080349,79,0.6587,Java Developer with 1.8 yrs; 0 AI core skills; response rate 0.61.
+CAND_0038631,80,0.6586,Backend Engineer with 7.9 yrs; 0 AI core skills; response rate 0.62.
+CAND_0018553,81,0.6581,Senior Software Engineer with 5.5 yrs; 1 AI core skills; response rate 0.19.
+CAND_0021163,82,0.658,Senior Software Engineer with 7.1 yrs; 2 AI core skills; response rate 0.73.
+CAND_0011643,83,0.6578,AI Research Engineer with 4.2 yrs; 4 AI core skills; response rate 0.85.
+CAND_0017614,84,0.6578,QA Engineer with 5.1 yrs; 2 AI core skills; response rate 0.16.
+CAND_0028839,85,0.6576,Java Developer with 6.9 yrs; 0 AI core skills; response rate 0.82.
+CAND_0043936,86,0.6575,AI Research Engineer with 3.7 yrs; 4 AI core skills; response rate 0.36.
+CAND_0054377,87,0.6574,AI Research Engineer with 4.6 yrs; 5 AI core skills; response rate 0.33.
+CAND_0071747,88,0.6574,AI Research Engineer with 4.2 yrs; 3 AI core skills; response rate 0.87.
+CAND_0062561,89,0.6573,ML Engineer with 5.9 yrs; 3 AI core skills; response rate 0.36.
+CAND_0093883,90,0.6572,AI Research Engineer with 5.0 yrs; 1 AI core skills; response rate 0.56.
+CAND_0007460,91,0.6572,AI Engineer with 4.7 yrs; 4 AI core skills; response rate 0.48.
+CAND_0069248,92,0.6572,AI Research Engineer with 5.4 yrs; 3 AI core skills; response rate 0.75.
+CAND_0054100,93,0.657,Junior ML Engineer with 6.0 yrs; 2 AI core skills; response rate 0.79.
+CAND_0041079,94,0.6569,Java Developer with 1.5 yrs; 0 AI core skills; response rate 0.81.
+CAND_0099725,95,0.6568,QA Engineer with 2.2 yrs; 0 AI core skills; response rate 0.42.
+CAND_0020343,96,0.6565,Java Developer with 3.3 yrs; 1 AI core skills; response rate 0.22.
+CAND_0072634,97,0.6565,Java Developer with 4.6 yrs; 1 AI core skills; response rate 0.58.
+CAND_0040635,98,0.6564,Software Engineer with 4.6 yrs; 2 AI core skills; response rate 0.38.
+CAND_0004534,99,0.6564,Senior Software Engineer (ML) with 4.2 yrs; 2 AI core skills; response rate 0.53.
+CAND_0096104,100,0.6563,AI Specialist with 7.0 yrs; 0 AI core skills; response rate 0.33.
